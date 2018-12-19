@@ -5,3 +5,6 @@
 
 # 클러스터링
 ## K-means, unsupervised
+1. 중심(Centroid)에 가까운 데이터를 클러스터에 포함시킵니다. 
+2. 중심(Centroid)를 클러스터의 중앙으로 이동시킵니다. 
+
