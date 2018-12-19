@@ -1,1 +1,1 @@
-Tensorflow는 기본적으로 대규모 분산 학습 및 추론을 위한 라이브러리
+ML/DL Self Study
