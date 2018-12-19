@@ -30,6 +30,7 @@
 
 # Artificial Neural Network
 `Y = Activation Function(X * W + b)`
+
 입력값 X에 가중치 W를 곱한 값에 편향(Bias)를 더한 값이 결과 값의 수식이 됨
 활성화 함수(Activation Function)은 출력 값을 인공 신경망에 적합하게 바꾸어주는 역할
-가장 많이 사용되는 함수는 시그모이드(Sigmoid), ReLU
+가장 많이 사용되는 함수는 **시그모이드(Sigmoid), ReLU**
